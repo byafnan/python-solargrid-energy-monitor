@@ -1,7 +1,7 @@
 # SolarGrid energy monitor
 
-[![tests](https://github.com/afnanamirruddin/python-solargrid-energy-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-solargrid-energy-monitor/actions/workflows/tests.yml)
-[![Open solargrid_energy_monitor.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-solargrid-energy-monitor/blob/main/solargrid_energy_monitor.ipynb)
+[![tests](https://github.com/byafnan/python-solargrid-energy-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-solargrid-energy-monitor/actions/workflows/tests.yml)
+[![Open solargrid_energy_monitor.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-solargrid-energy-monitor/blob/main/solargrid_energy_monitor.ipynb)
 
 A nested-loop program that monitors three solar stations. For each station it reads the panel capacity, computes the energy for one to five hours of sunlight, rates each reading, and prints the station's total and average. It uses no lists, tuples, dictionaries or functions.
 
